@@ -1,4 +1,4 @@
-code :
+sample model code :
 ```
 import (
 	"github.com/pkrss/go-utils/orm"
