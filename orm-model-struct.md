@@ -36,9 +36,9 @@ func (this *Menu) TableName() string {
 
 orm:"tag values split by ;"
 
-null: can null. default not null
-ro: read only. skip this field when update and insert.
-auto_now_add: like auto_now,but it effect only when first time.
-auto_now: used time now, ignore this field real value.
+- null: can null. default not null
+- ro: read only. skip this field when update and insert.
+- auto_now_add: like auto_now,but it effect only when first time.
+- auto_now: used time now, ignore this field real value.
 
 
