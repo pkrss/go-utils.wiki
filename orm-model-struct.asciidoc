@@ -1,5 +1,5 @@
-
-
+code :
+```
 import (
 	"github.com/pkrss/go-utils/orm"
 	custom "github.com/pkrss/go-utils/orm/fields"
@@ -30,6 +30,7 @@ func (this *Menu) TableName() string {
 //func (this *Menu) SelSql() string {
 //	return ""
 //}
+```
 
 == fields tag ==
 
